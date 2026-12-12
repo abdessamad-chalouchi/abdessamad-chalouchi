@@ -77,6 +77,6 @@ the platform, and I know how to make it secure and audit-ready from day one.
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 ### 📈 Coding activity
-
+![WakaTime weekly](https://github-readme-stats.vercel.app/api/wakatime?username=abdessamad_chalouchi&layout=compact&hide_border=true)
 [View my live WakaTime stats →](https://wakatime.com/@abdessamad_chalouchi)
 
