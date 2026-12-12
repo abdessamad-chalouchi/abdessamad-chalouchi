@@ -70,3 +70,9 @@ the platform, and I know how to make it secure and audit-ready from day one.
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdessamad-chalouchi&layout=compact&hide_border=true)
 
 </div>
+---
+
+### 📈 Coding activity
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
