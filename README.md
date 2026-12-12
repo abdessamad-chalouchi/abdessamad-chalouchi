@@ -102,7 +102,5 @@ No AI Coding Activity Tracked This Week
  Last Updated on 12/12/2026 20:01:12 UTC
 <!--END_SECTION:waka-->
 ### 📈 Coding activity
-![WakaTime weekly](https://github-readme-stats.vercel.app/api/wakatime?username=abdessamad_chalouchi&layout=compact&hide_border=true&v=2)
-<br/>
 [View my live WakaTime stats →](https://wakatime.com/@abdessamad_chalouchi)
 
