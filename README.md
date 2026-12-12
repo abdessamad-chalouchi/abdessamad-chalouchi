@@ -78,6 +78,3 @@ the platform, and I know how to make it secure and audit-ready from day one.
 <!--END_SECTION:waka-->
 ### 📈 Coding activity
 
-<p align="center">
-  <img src="PASTE_YOUR_WAKATIME_EMBED_URL" alt="Weekly coding activity"/>
-</p>
