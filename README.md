@@ -75,6 +75,31 @@ the platform, and I know how to make it secure and audit-ready from day one.
 ### 📈 Coding activity
 
 <!--START_SECTION:waka-->
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-6%20hrs%208%20mins-blue?style=flat)
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+Python                   38 mins             ██████████████░░░░░░░░░░░   57.04 % 
+JSON                     28 mins             ███████████░░░░░░░░░░░░░░   42.90 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+
+🔥 Editors: 
+VS Code                  1 hr 7 mins         █████████████████████████   100.00 % 
+
+💻 Operating System: 
+Windows                  1 hr 7 mins         █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
+
+ Last Updated on 12/12/2026 20:01:12 UTC
 <!--END_SECTION:waka-->
 ### 📈 Coding activity
 ![WakaTime weekly](https://github-readme-stats.vercel.app/api/wakatime?username=abdessamad_chalouchi&layout=compact&hide_border=true&v=2)
