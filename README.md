@@ -81,18 +81,18 @@ the platform, and I know how to make it secure and audit-ready from day one.
 
 ```text
 💬 Programming Languages: 
-Java                     2 hrs 7 mins        ██████████████░░░░░░░░░░░   57.09 % 
-JSON                     33 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-YAML                     29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
-Python                   10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
-XML                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
+Java                     2 hrs 7 mins        ███████████████░░░░░░░░░░   60.08 % 
+YAML                     29 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
+JSON                     22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
+Python                   10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
+XML                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
 
 🔥 Editors: 
-IntelliJ IDEA            2 hrs 55 mins       ████████████████████░░░░░   78.59 % 
-VS Code                  47 mins             █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
+IntelliJ IDEA            2 hrs 55 mins       █████████████████████░░░░   82.70 % 
+VS Code                  36 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
 
 💻 Operating System: 
-Windows                  3 hrs 43 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 32 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -102,7 +102,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 17/12/2026 20:52:09 UTC
+ Last Updated on 18/12/2026 20:54:01 UTC
 <!--END_SECTION:waka-->
 ### 📈 Coding activity
 [View my live WakaTime stats →](https://wakatime.com/@abdessamad_chalouchi)
