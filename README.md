@@ -81,18 +81,15 @@ the platform, and I know how to make it secure and audit-ready from day one.
 
 ```text
 💬 Programming Languages: 
-JSON                     17 mins             ███████░░░░░░░░░░░░░░░░░░   29.02 % 
-Java                     14 mins             ██████░░░░░░░░░░░░░░░░░░░   24.33 % 
-YAML                     8 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.46 % 
-Python                   4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
-XML                      4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
+JSON                     17 mins             █████████████████░░░░░░░░   66.70 % 
+Python                   4 mins              █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
+Java Properties          3 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 
 🔥 Editors: 
-IntelliJ IDEA            33 mins             ██████████████░░░░░░░░░░░   56.49 % 
-VS Code                  25 mins             ███████████░░░░░░░░░░░░░░   43.51 % 
+VS Code                  25 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  59 mins             █████████████████████████   100.00 % 
+Windows                  25 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -102,7 +99,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 20/12/2026 20:22:09 UTC
+ Last Updated on 21/12/2026 23:22:15 UTC
 <!--END_SECTION:waka-->
 ### 📈 Coding activity
 [View my live WakaTime stats →](https://wakatime.com/@abdessamad_chalouchi)
