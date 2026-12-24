@@ -81,13 +81,14 @@ the platform, and I know how to make it secure and audit-ready from day one.
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+INI                      4 mins              ████████████████░░░░░░░░░   64.81 % 
+YAML                     2 mins              █████████░░░░░░░░░░░░░░░░   35.19 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  6 mins              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  6 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -97,7 +98,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 23/12/2026 21:43:02 UTC
+ Last Updated on 24/12/2026 21:44:36 UTC
 <!--END_SECTION:waka-->
 ### 📈 Coding activity
 [View my live WakaTime stats →](https://wakatime.com/@abdessamad_chalouchi)
