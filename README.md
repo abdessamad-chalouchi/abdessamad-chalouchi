@@ -81,15 +81,17 @@ the platform, and I know how to make it secure and audit-ready from day one.
 
 ```text
 💬 Programming Languages: 
-INI                      6 mins              ███████████████░░░░░░░░░░   60.10 % 
-YAML                     2 mins              ██████░░░░░░░░░░░░░░░░░░░   24.35 % 
-Python                   1 min               ████░░░░░░░░░░░░░░░░░░░░░   15.55 % 
+YAML                     28 mins             ██████████████████░░░░░░░   71.57 % 
+Bash                     6 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
+INI                      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.03 % 
+Python                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+Batchfile                0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
 
 🔥 Editors: 
-VS Code                  10 mins             █████████████████████████   100.00 % 
+VS Code                  39 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  10 mins             █████████████████████████   100.00 % 
+Windows                  39 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -99,7 +101,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 30/12/2026 23:36:17 UTC
+ Last Updated on 31/12/2026 22:25:42 UTC
 <!--END_SECTION:waka-->
 ### 📈 Coding activity
 [View my live WakaTime stats →](https://wakatime.com/@abdessamad_chalouchi)
